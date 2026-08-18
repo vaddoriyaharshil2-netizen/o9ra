@@ -1,0 +1,15 @@
+
+create table abc(id number(3),name varchar2(22));
+
+select * from abc;
+
+insert into  abc values(1,'harshil');
+
+select id as student_id from abc;
+select id  student_id from abc;
+
+select id  student_id , name student_name from abc;
+
+select id as "id of student" from abc;
+
+

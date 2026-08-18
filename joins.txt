@@ -1,0 +1,37 @@
+create table emp(empno number(4),ename varchar2(22),job varchar2(22),mgr number(4),deptno number(4));
+
+select * from emp;
+
+insert into emp values(111,'ram','analist',444,10);
+insert into emp values(222,'shyam','clark',333,20);
+insert into emp values(333,'jigar','manager',111,10);
+insert into emp values(444,'kam','engineer',222,40);
+
+
+create table dept (deptno number(4),dname varchar2(33),loc varchar2(22));
+
+insert into dept values(20,'acco','bgsr');
+insert into dept values(10,'mark','hyd');
+insert into dept values(30,'hr','mumbai');
+
+select * from dept;
+
+select empno,ename,job,dname,loc from emp e,dept d where e.deptno=d.deptno;
+
+
+
+//right-outer joins
+
+select * from emp;
+select * from dept;
+
+select e.empno,e.job,d.dname,d.deptno from emp e,dept d where e.deptno=d.deptno;
+
+
+// full oter join
+
+
+select e.empno,e.ename,e.job,d.dname,d.deptno from emp e,dept d where e.deptno(+)=d.deptno union select e.empno,e.ename,e.job,d.dname,d.deptno from emp e ,dept d where e.deptno=d.deptno;
+create table selfj(rollno number(3),name varchar2(33),newroll number(3));
+
+select s2.rollno old_name ,s1.newroll new_name from selfjs1 join selfjs2 on s1.
